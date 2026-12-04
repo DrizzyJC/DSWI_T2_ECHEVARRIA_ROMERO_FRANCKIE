@@ -1,0 +1,13 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# User-specific local settings / secrets
+appsettings.Development.json
+secrets.json
+sql/

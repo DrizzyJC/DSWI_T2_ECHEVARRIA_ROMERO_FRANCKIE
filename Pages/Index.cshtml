@@ -1,0 +1,75 @@
+@page
+@model DSW1_T2_Razor.Pages.IndexModel
+
+@{
+    ViewData["Title"] = "Listado de pasajes";
+}
+
+<h1>Listado de pasajes</h1>
+
+<p>
+    <strong>Total de registros encontrados: @Model.Total</strong>
+</p>
+
+@if (TempData["Mensaje"] is string mensaje)
+{
+    <p class="notice" role="status">@mensaje</p>
+}
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Fecha de compra</th>
+            <th>Precio</th>
+            <th>Estado</th>
+            <th>Pasajero</th>
+            <th>ID vuelo</th>
+            <th>Ruta</th>
+            <th>Aerolínea</th>
+            <th>Fecha de salida</th>
+            <th>Acción</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var pasaje in Model.Pasajes)
+        {
+            <tr>
+                <td>@pasaje.IdPasaje</td>
+                <td>@pasaje.FechaCompra.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>@pasaje.PrecioPagado.ToString("C")</td>
+                <td>@pasaje.Estado</td>
+                <td>@pasaje.NombrePasajero</td>
+                <td>@pasaje.IdVuelo</td>
+                <td>@pasaje.Ruta</td>
+                <td>@pasaje.Aerolinea</td>
+                <td>@pasaje.FechaSalida.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>
+                    <a class="btn-actualizar"
+                       asp-page="/Edit"
+                       asp-route-id="@pasaje.IdPasaje">
+                        Actualizar
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<nav class="pager" aria-label="Paginación">
+    @if (Model.Pagina > 1)
+    {
+        <a asp-page="/Index" asp-route-pagina="@(Model.Pagina - 1)">
+            Anterior
+        </a>
+    }
+
+    <span>Página @Model.Pagina de @Model.Paginas</span>
+
+    @if (Model.Pagina < Model.Paginas)
+    {
+        <a asp-page="/Index" asp-route-pagina="@(Model.Pagina + 1)">
+            Siguiente
+        </a>
+    }
+</nav>

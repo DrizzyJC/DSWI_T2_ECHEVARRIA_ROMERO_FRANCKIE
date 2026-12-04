@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Pasajes</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 2rem;
+            color: #222;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            font-size: .9rem;
+        }
+
+        th, td {
+            border: 1px solid #bbb;
+            padding: .55rem;
+            text-align: left;
+        }
+
+        th {
+            background: #eaf1f8;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin: .8rem 0 .25rem;
+        }
+
+        input, select {
+            padding: .5rem;
+            width: 100%;
+            max-width: 500px;
+            box-sizing: border-box;
+        }
+
+        .notice {
+            padding: .8rem;
+            background: #e3f5e8;
+        }
+
+        .error {
+            color: #a00;
+        }
+
+        .pager {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        button {
+            padding: .6rem 1rem;
+        }
+
+        .btn-actualizar {
+            display: inline-block;
+            padding: 8px 12px;
+            background: #0759a5;
+            color: white;
+            border-radius: 4px;
+            text-decoration: none;
+        }
+
+            .btn-actualizar:hover {
+                background: #064780;
+            }
+    </style>
+</head>
+<body>
+    <main>
+        @RenderBody()
+    </main>
+</body>
+</html>
