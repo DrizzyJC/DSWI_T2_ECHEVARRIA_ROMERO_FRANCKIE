@@ -1,5 +1,5 @@
-using DSW1_T2_Razor.Data;
-using DSW1_T2_Razor.Services;
+using DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Data;
+using DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddRazorPages();

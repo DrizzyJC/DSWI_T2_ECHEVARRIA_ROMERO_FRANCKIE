@@ -1,4 +1,4 @@
-namespace DSW1_T2_Razor.Models;
+namespace DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Models;
 
 public sealed class PasajeDto
 {

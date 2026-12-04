@@ -1,8 +1,8 @@
-using DSW1_T2_Razor.Models;
-using DSW1_T2_Razor.Services;
+using DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Models;
+using DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Services;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
-namespace DSW1_T2_Razor.Pages;
+namespace DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Pages;
 
 public sealed class IndexModel : PageModel
 {

@@ -1,8 +1,8 @@
 using System.Data;
-using DSW1_T2_Razor.Models;
+using DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Models;
 using Microsoft.Data.SqlClient;
 
-namespace DSW1_T2_Razor.Data;
+namespace DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Data;
 
 public sealed class PasajesRepository(IConfiguration configuration)
 {

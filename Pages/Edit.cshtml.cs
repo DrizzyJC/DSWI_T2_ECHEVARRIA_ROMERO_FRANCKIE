@@ -1,11 +1,11 @@
 using System.ComponentModel.DataAnnotations;
-using DSW1_T2_Razor.Models;
-using DSW1_T2_Razor.Services;
+using DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Models;
+using DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Services;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
 
-namespace DSW1_T2_Razor.Pages;
+namespace DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Pages;
 
 public sealed class EditModel(PasajesApiClient api) : PageModel
 {

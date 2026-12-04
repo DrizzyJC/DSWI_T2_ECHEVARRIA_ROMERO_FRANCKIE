@@ -1,7 +1,7 @@
 using System.Net.Http.Json;
-using DSW1_T2_Razor.Models;
+using DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Models;
 
-namespace DSW1_T2_Razor.Services;
+namespace DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Services;
 
 public sealed class PasajesApiClient(HttpClient http)
 {

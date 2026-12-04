@@ -1,8 +1,8 @@
-using DSW1_T2_Razor.Data;
-using DSW1_T2_Razor.Models;
+using DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Data;
+using DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace DSW1_T2_Razor.Controllers;
+namespace DSW1_T2_ECHEVARRIA_ROMERO_FRANCKIE.Controllers;
 
 [ApiController, Route("api/[controller]")]
 public sealed class PasajesController(PasajesRepository repo) : ControllerBase
